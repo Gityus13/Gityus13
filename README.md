@@ -6,7 +6,7 @@
   <img alt="GITYUS13 - Developer" src="./assets/hero-light.svg" width="100%" />
 </picture>
 
-<a href="https://yusif.site">Website</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Gityus13?tab=repositories">Repositories</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Gityus13?tab=followers">Followers</a>
+<a href="https://gityus13.dev">Website</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Gityus13?tab=followers">Followers</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:yusif.kurba@gmail.com">Contact</a>
 
 </div>
 
