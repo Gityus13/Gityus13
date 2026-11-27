@@ -68,12 +68,6 @@ All projects, source code and experiments live on GitHub.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Gityus13&bg_color=0d1117&color=8B949E&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Gityus13&bg_color=ffffff&color=57606A&line=0D1117&point=0D1117&area=true&area_color=0D1117&hide_border=true" />
-  <img alt="Contribution activity" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gityus13&bg_color=ffffff&color=57606A&line=0D1117&point=0D1117&area=true&area_color=0D1117&hide_border=true" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gityus13/Gityus13/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gityus13/Gityus13/output/github-snake.svg" />
   <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/Gityus13/Gityus13/output/github-snake.svg" />
