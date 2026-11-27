@@ -34,14 +34,21 @@ I build interactive web experiences, embedded hardware and locally hosted AI sys
 
 <img src="./assets/section-projects.svg" alt="Projects" width="100%" />
 
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| **J.A.R.V.I.S.** | Voice-driven AI assistant with a HUD interface, running on local models | Node.js, Ollama |
-| **RESQ-X** | Earthquake rescue robot, hardware and software built around a Raspberry Pi 5 | Raspberry Pi 5 |
-| **Minecraft AI Companion** | Forge mod for 1.20.1 that connects an in-game companion to a local language model | Java, Forge, Ollama |
-| **Automotive 3D showcases** | Cinematic 3D websites for the BMW M5 F90 and the Rolls-Royce Ghost | Three.js, GSAP |
-| **FIG: A Living Heritage** | Editorial website on the fig heritage of Azerbaijan | Vite, Three.js, GSAP |
-| **[yusif.site](https://yusif.site)** | Personal site, self-hosted on a Raspberry Pi 5 behind a Cloudflare Tunnel | Cloudflare Tunnel |
+<div align="center">
+
+All projects, source code and experiments live on GitHub.
+
+<br />
+
+<a href="https://github.com/Gityus13?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/button-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/button-light.svg" />
+    <img alt="View all repositories" src="./assets/button-light.svg" width="360" />
+  </picture>
+</a>
+
+</div>
 
 <br />
 
@@ -64,6 +71,12 @@ I build interactive web experiences, embedded hardware and locally hosted AI sys
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Gityus13&bg_color=0d1117&color=8B949E&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Gityus13&bg_color=ffffff&color=57606A&line=0D1117&point=0D1117&area=true&area_color=0D1117&hide_border=true" />
   <img alt="Contribution activity" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gityus13&bg_color=ffffff&color=57606A&line=0D1117&point=0D1117&area=true&area_color=0D1117&hide_border=true" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gityus13/Gityus13/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gityus13/Gityus13/output/github-snake.svg" />
+  <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/Gityus13/Gityus13/output/github-snake.svg" />
 </picture>
 
 <br /><br />
